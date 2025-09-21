@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "AuthGuardian - 2FA Manager",
+    "slug": "AuthGuardian",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F23"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan QR codes for adding 2FA accounts."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F0F23"
+      },
+      "package": "com.authguardian.app",
+      "permissions": [
+        "VIBRATE",
+        "CAMERA",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-barcode-scanner",
+      "expo-camera"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4b0f80e5-be6a-4a11-a5d7-800435c16eef"
+      }
+    }
+  }
+}
